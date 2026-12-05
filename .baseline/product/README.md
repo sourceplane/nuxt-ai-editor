@@ -58,7 +58,7 @@ extend, reduce, simplify, summarize, translate — runs on **Workers AI** (GLM
 4.7 Flash, its reasoning off) through the Worker's `AI` binding, on the
 Cloudflare account it deploys into: nothing to configure, and the account's
 Workers AI usage is what it costs. The template's own model —
-`deepseek/deepseek-v4.1-flash` through the [Vercel AI Gateway](https://vercel.com/docs/ai-gateway),
+`deepseek/deepseek-v4.1-flash` through the Vercel AI Gateway,
 with its routing and data-retention options — is used instead once you give
 it the gateway's key: store it as the product's Orun secret
 `AI_GATEWAY_API_KEY` on each environment, then redeploy (below).
