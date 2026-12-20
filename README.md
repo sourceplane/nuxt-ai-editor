@@ -1,5 +1,11 @@
 # nuxt-ai-editor
 
+<!-- orunbase:about:start -->
+> **An [Orunbase](https://orunbase.com) baseline.** Orunbase is the foundation for your software factory. Each baseline is a well-architected starting point for one stack and its business logic. Its standards, guardrails and pipelines are written down as intent with [orun](https://github.com/sourceplane/orun), platform discipline as code. Coding agents do their best work with full context and clear guardrails, so here they get both and move freely within your platform's standards.
+>
+> **[Build nuxt-ai-editor on Orunbase →](https://orunbase.com/baselines/nuxt-ai-editor/)** · [Browse all baselines](https://orunbase.com/baselines/) · [orun docs](https://orun.dev/)
+<!-- orunbase:about:end -->
+
 Vercel's [Nuxt AI-powered Notion-like WYSIWYG editor](https://vercel.com/templates/nuxt/nuxt-ai-editor)
 — the [Nuxt UI editor template](https://github.com/nuxt-ui-templates/editor):
 a Notion-like editor with rich text, tables, task lists, code blocks, slash
